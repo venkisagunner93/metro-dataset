@@ -1,0 +1,456 @@
+[
+ {
+  "id": "blank-bar",
+  "engine": "retail",
+  "money": 0,
+  "materialsAllow": 0,
+  "owner": {
+   "drive": {
+    "content": 34,
+    "measured": 33,
+    "riskTaker": 33
+   },
+   "moneyHabit": {
+    "stingy": 34,
+    "balanced": 33,
+    "lavish": 33
+   },
+   "lifestyle": {
+    "lazy": 34,
+    "social": 33,
+    "partyAnimal": 33
+   },
+   "politics": {
+    "left": 34,
+    "center": 33,
+    "right": 33
+   },
+   "temperament": {
+    "calm": 34,
+    "anxious": 33,
+    "hotHeaded": 33
+   }
+  },
+  "sells": {
+   "name": "nightlife",
+   "amount": 0,
+   "missed": 0,
+   "inStock": null,
+   "price": 100,
+   "othersOffering": 0
+  },
+  "buys": [
+   {
+    "name": "alcohol",
+    "amount": 0,
+    "missed": 0,
+    "inStock": 0,
+    "price": 100,
+    "othersOffering": 0
+   },
+   {
+    "name": "songs",
+    "amount": 0,
+    "missed": 0,
+    "inStock": 0,
+    "price": 100,
+    "othersOffering": 0
+   }
+  ],
+  "hires": [
+   {
+    "discipline": "basic work",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "music making",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   }
+  ],
+  "labels": {
+   "sells": {
+    "amount": null,
+    "price": null,
+    "confidence": null
+   },
+   "buys": [
+    {
+     "name": "alcohol",
+     "amount": null,
+     "price": null,
+     "confidence": null
+    },
+    {
+     "name": "songs",
+     "amount": null,
+     "price": null,
+     "confidence": null
+    }
+   ],
+   "hires": [
+    {
+     "discipline": "basic work",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "music making",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "blank-clothes-factory",
+  "engine": "sez",
+  "money": 0,
+  "materialsAllow": 0,
+  "owner": {
+   "drive": {
+    "content": 34,
+    "measured": 33,
+    "riskTaker": 33
+   },
+   "moneyHabit": {
+    "stingy": 34,
+    "balanced": 33,
+    "lavish": 33
+   },
+   "lifestyle": {
+    "lazy": 34,
+    "social": 33,
+    "partyAnimal": 33
+   },
+   "politics": {
+    "left": 34,
+    "center": 33,
+    "right": 33
+   },
+   "temperament": {
+    "calm": 34,
+    "anxious": 33,
+    "hotHeaded": 33
+   }
+  },
+  "sells": {
+   "name": "clothes",
+   "amount": 0,
+   "missed": 0,
+   "inStock": 0,
+   "price": 100,
+   "othersOffering": 0
+  },
+  "buys": [
+   {
+    "name": "cloth",
+    "amount": 0,
+    "missed": 0,
+    "inStock": 0,
+    "price": 100,
+    "othersOffering": 0
+   }
+  ],
+  "hires": [
+   {
+    "discipline": "basic work",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "acting",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "building",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "care",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "chemistry",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "coaching",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "computing",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "cooking",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "design",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "driving",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "engineering",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "finance",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "gardening",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "hairdressing",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "health",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "music making",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "teaching",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   },
+   {
+    "discipline": "textiles",
+    "workers": 0,
+    "missed": 0,
+    "pay": 100,
+    "looking": 0,
+    "bestSkill": null,
+    "averageSkill": null
+   }
+  ],
+  "labels": {
+   "sells": {
+    "amount": null,
+    "price": null,
+    "confidence": null
+   },
+   "buys": [
+    {
+     "name": "cloth",
+     "amount": null,
+     "price": null,
+     "confidence": null
+    }
+   ],
+   "hires": [
+    {
+     "discipline": "basic work",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "acting",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "building",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "care",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "chemistry",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "coaching",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "computing",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "cooking",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "design",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "driving",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "engineering",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "finance",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "gardening",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "hairdressing",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "health",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "music making",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "teaching",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    },
+    {
+     "discipline": "textiles",
+     "workers": null,
+     "pay": null,
+     "confidence": null
+    }
+   ]
+  }
+ }
+]

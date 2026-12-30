@@ -1,0 +1,1077 @@
+{
+ "title": "Household rows",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "description": "One home in one month",
+  "properties": {
+   "home": {
+    "type": "string",
+    "description": "An id for the row, used once"
+   },
+   "hasHome": {
+    "type": "boolean",
+    "description": "false = they camp"
+   },
+   "people": {
+    "type": "array",
+    "description": "Everyone who lives there",
+    "items": {
+     "type": "object",
+     "description": "One person who lives in the home",
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "First and last name. The model does not read it"
+      },
+      "person": {
+       "type": "string",
+       "description": "\"person 1\", \"person 2\" and so on"
+      },
+      "partner": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "The \"person\" of someone in this home, or null"
+      },
+      "parentsInHome": {
+       "type": "array",
+       "description": "Their parents in this home",
+       "items": {
+        "type": "string",
+        "description": "A \"person\""
+       }
+      },
+      "childrenInHome": {
+       "type": "array",
+       "description": "Their children in this home",
+       "items": {
+        "type": "string",
+        "description": "A \"person\""
+       }
+      },
+      "ageMonths": {
+       "type": "integer",
+       "description": "Age in months",
+       "minimum": 0
+      },
+      "sex": {
+       "type": "string",
+       "description": "Sex",
+       "enum": [
+        "female",
+        "male"
+       ]
+      },
+      "monthsSinceMovingHere": {
+       "type": [
+        "integer",
+        "null"
+       ],
+       "description": "null = born here",
+       "minimum": 0
+      },
+      "education": {
+       "type": "string",
+       "description": "Highest level finished",
+       "enum": [
+        "none",
+        "elementary",
+        "middle",
+        "high",
+        "university",
+        "postgraduate"
+       ]
+      },
+      "status": {
+       "type": "string",
+       "description": "What they do",
+       "enum": [
+        "studying",
+        "lookingForWork",
+        "working",
+        "idle",
+        "retired"
+       ]
+      },
+      "job": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Their job, or null"
+      },
+      "monthsWorked": {
+       "type": "integer",
+       "description": "Months worked so far",
+       "minimum": 0
+      },
+      "savings": {
+       "type": "number",
+       "description": "Savings. May be below 0. Dollars"
+      },
+      "retirementFund": {
+       "type": "number",
+       "description": "Retirement fund. Dollars",
+       "minimum": 0
+      },
+      "health": {
+       "type": "number",
+       "description": "Health",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "lastMonth": {
+       "type": "object",
+       "description": "Their money last month",
+       "properties": {
+        "income": {
+         "type": "number",
+         "description": "Pay. Dollars",
+         "minimum": 0
+        },
+        "tax": {
+         "type": "number",
+         "description": "Income tax. Dollars",
+         "minimum": 0
+        },
+        "food": {
+         "type": "number",
+         "description": "Food. Dollars",
+         "minimum": 0
+        },
+        "rent": {
+         "type": "number",
+         "description": "Rent. Dollars",
+         "minimum": 0
+        },
+        "childCosts": {
+         "type": "number",
+         "description": "Costs of children. Dollars",
+         "minimum": 0
+        },
+        "extras": {
+         "type": "number",
+         "description": "Everything else they bought. Dollars",
+         "minimum": 0
+        },
+        "toParents": {
+         "type": "number",
+         "description": "Given to parents. Dollars",
+         "minimum": 0
+        },
+        "fromChildren": {
+         "type": "number",
+         "description": "Got from children. Dollars",
+         "minimum": 0
+        },
+        "intoRetirement": {
+         "type": "number",
+         "description": "Put into the retirement fund. Dollars",
+         "minimum": 0
+        },
+        "fromRetirement": {
+         "type": "number",
+         "description": "Taken from the retirement fund. Dollars",
+         "minimum": 0
+        },
+        "retirementGrowth": {
+         "type": "number",
+         "description": "What the retirement fund earned. Dollars"
+        },
+        "fromPartner": {
+         "type": "number",
+         "description": "Got from the partner. Dollars"
+        },
+        "inherited": {
+         "type": "number",
+         "description": "Inherited. Dollars",
+         "minimum": 0
+        },
+        "unpaid": {
+         "type": "number",
+         "description": "Bills they could not pay. Dollars",
+         "minimum": 0
+        },
+        "wealthChange": {
+         "type": "number",
+         "description": "Change in savings. Dollars"
+        }
+       },
+       "required": [
+        "income",
+        "tax",
+        "food",
+        "rent",
+        "childCosts",
+        "extras",
+        "toParents",
+        "fromChildren",
+        "intoRetirement",
+        "fromRetirement",
+        "retirementGrowth",
+        "fromPartner",
+        "inherited",
+        "unpaid",
+        "wealthChange"
+       ],
+       "additionalProperties": false
+      },
+      "traits": {
+       "type": "object",
+       "description": "Traits now",
+       "properties": {
+        "drive": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "content": {
+           "type": "number",
+           "description": "content. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "measured": {
+           "type": "number",
+           "description": "measured. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "riskTaker": {
+           "type": "number",
+           "description": "riskTaker. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "content",
+          "measured",
+          "riskTaker"
+         ],
+         "additionalProperties": false
+        },
+        "moneyHabit": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "stingy": {
+           "type": "number",
+           "description": "stingy. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "balanced": {
+           "type": "number",
+           "description": "balanced. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "lavish": {
+           "type": "number",
+           "description": "lavish. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "stingy",
+          "balanced",
+          "lavish"
+         ],
+         "additionalProperties": false
+        },
+        "lifestyle": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "lazy": {
+           "type": "number",
+           "description": "lazy. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "social": {
+           "type": "number",
+           "description": "social. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "partyAnimal": {
+           "type": "number",
+           "description": "partyAnimal. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "lazy",
+          "social",
+          "partyAnimal"
+         ],
+         "additionalProperties": false
+        },
+        "politics": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "left": {
+           "type": "number",
+           "description": "left. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "center": {
+           "type": "number",
+           "description": "center. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "right": {
+           "type": "number",
+           "description": "right. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "left",
+          "center",
+          "right"
+         ],
+         "additionalProperties": false
+        },
+        "temperament": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "calm": {
+           "type": "number",
+           "description": "calm. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "anxious": {
+           "type": "number",
+           "description": "anxious. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "hotHeaded": {
+           "type": "number",
+           "description": "hotHeaded. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "calm",
+          "anxious",
+          "hotHeaded"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "drive",
+        "moneyHabit",
+        "lifestyle",
+        "politics",
+        "temperament"
+       ],
+       "additionalProperties": false
+      },
+      "birthTraits": {
+       "type": "object",
+       "description": "Traits at birth",
+       "properties": {
+        "drive": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "content": {
+           "type": "number",
+           "description": "content. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "measured": {
+           "type": "number",
+           "description": "measured. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "riskTaker": {
+           "type": "number",
+           "description": "riskTaker. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "content",
+          "measured",
+          "riskTaker"
+         ],
+         "additionalProperties": false
+        },
+        "moneyHabit": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "stingy": {
+           "type": "number",
+           "description": "stingy. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "balanced": {
+           "type": "number",
+           "description": "balanced. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "lavish": {
+           "type": "number",
+           "description": "lavish. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "stingy",
+          "balanced",
+          "lavish"
+         ],
+         "additionalProperties": false
+        },
+        "lifestyle": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "lazy": {
+           "type": "number",
+           "description": "lazy. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "social": {
+           "type": "number",
+           "description": "social. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "partyAnimal": {
+           "type": "number",
+           "description": "partyAnimal. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "lazy",
+          "social",
+          "partyAnimal"
+         ],
+         "additionalProperties": false
+        },
+        "politics": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "left": {
+           "type": "number",
+           "description": "left. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "center": {
+           "type": "number",
+           "description": "center. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "right": {
+           "type": "number",
+           "description": "right. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "left",
+          "center",
+          "right"
+         ],
+         "additionalProperties": false
+        },
+        "temperament": {
+         "type": "object",
+         "description": "Adds up to 100",
+         "properties": {
+          "calm": {
+           "type": "number",
+           "description": "calm. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "anxious": {
+           "type": "number",
+           "description": "anxious. Percent",
+           "minimum": 0,
+           "maximum": 100
+          },
+          "hotHeaded": {
+           "type": "number",
+           "description": "hotHeaded. Percent",
+           "minimum": 0,
+           "maximum": 100
+          }
+         },
+         "required": [
+          "calm",
+          "anxious",
+          "hotHeaded"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "drive",
+        "moneyHabit",
+        "lifestyle",
+        "politics",
+        "temperament"
+       ],
+       "additionalProperties": false
+      },
+      "desires": {
+       "type": "object",
+       "description": "Desires",
+       "properties": {
+        "study": {
+         "type": "number",
+         "description": "Desire to study",
+         "minimum": -100,
+         "maximum": 100
+        },
+        "work": {
+         "type": "number",
+         "description": "Desire to work",
+         "minimum": -100,
+         "maximum": 100
+        }
+       },
+       "required": [
+        "study",
+        "work"
+       ],
+       "additionalProperties": false
+      },
+      "listening": {
+       "type": "object",
+       "description": "How much they listen to each. Adds up to 100",
+       "properties": {
+        "partner": {
+         "type": "number",
+         "description": "partner. Percent",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "family": {
+         "type": "number",
+         "description": "family. Percent",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "friends": {
+         "type": "number",
+         "description": "friends. Percent",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "city": {
+         "type": "number",
+         "description": "city. Percent",
+         "minimum": 0,
+         "maximum": 100
+        }
+       },
+       "required": [
+        "partner",
+        "family",
+        "friends",
+        "city"
+       ],
+       "additionalProperties": false
+      },
+      "people": {
+       "type": "object",
+       "description": "How many they have",
+       "properties": {
+        "friends": {
+         "type": "integer",
+         "description": "Friends",
+         "minimum": 0
+        },
+        "siblings": {
+         "type": "integer",
+         "description": "Brothers and sisters",
+         "minimum": 0
+        },
+        "livingParents": {
+         "type": "integer",
+         "description": "Living parents",
+         "minimum": 0
+        },
+        "childrenElsewhere": {
+         "type": "integer",
+         "description": "Children in other homes",
+         "minimum": 0
+        },
+        "otherFamily": {
+         "type": "integer",
+         "description": "Other family",
+         "minimum": 0
+        }
+       },
+       "required": [
+        "friends",
+        "siblings",
+        "livingParents",
+        "childrenElsewhere",
+        "otherFamily"
+       ],
+       "additionalProperties": false
+      },
+      "timeTogether": {
+       "type": "object",
+       "description": "Average time together. Percent",
+       "properties": {
+        "friends": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "With friends, or null without any",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "familyElsewhere": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "With family in other homes, or null without any",
+         "minimum": 0,
+         "maximum": 100
+        }
+       },
+       "required": [
+        "friends",
+        "familyElsewhere"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "person",
+      "partner",
+      "parentsInHome",
+      "childrenInHome",
+      "ageMonths",
+      "sex",
+      "monthsSinceMovingHere",
+      "education",
+      "status",
+      "job",
+      "monthsWorked",
+      "savings",
+      "retirementFund",
+      "health",
+      "lastMonth",
+      "traits",
+      "birthTraits",
+      "desires",
+      "listening",
+      "people",
+      "timeTogether"
+     ],
+     "additionalProperties": false
+    },
+    "minItems": 1
+   },
+   "latestNeeds": {
+    "type": "array",
+    "description": "The list as it stands just before the model answers. Empty in a home's first month",
+    "items": {
+     "type": "object",
+     "description": "One need on the list",
+     "properties": {
+      "need": {
+       "type": "string",
+       "description": "A need",
+       "enum": [
+        "accountant",
+        "alcohol",
+        "banking",
+        "bedding",
+        "car rental",
+        "charity",
+        "child support",
+        "childcare",
+        "children's clothes",
+        "church",
+        "cinema",
+        "cleaner",
+        "clothes",
+        "clothing repairs",
+        "college",
+        "computer",
+        "curtains",
+        "days out",
+        "decoration",
+        "dental insurance",
+        "dentist",
+        "doctor",
+        "eating out",
+        "electricity",
+        "films",
+        "floor cleaning",
+        "flooring",
+        "furniture",
+        "garden tools",
+        "gardener",
+        "gifts",
+        "groceries",
+        "gym",
+        "haircuts",
+        "health insurance",
+        "heater or fan",
+        "heating fuel",
+        "holidays",
+        "home",
+        "home insurance",
+        "home phone",
+        "home security",
+        "hospital",
+        "internet",
+        "kitchen things",
+        "laundry",
+        "lessons",
+        "life insurance",
+        "lottery",
+        "medical equipment",
+        "medical tests",
+        "medicine",
+        "mobile phone",
+        "moving help",
+        "music",
+        "musical instruments",
+        "other insurance",
+        "photography",
+        "plants",
+        "playing sport",
+        "politics",
+        "public transport",
+        "radio",
+        "reading",
+        "rubbish collection",
+        "school supplies",
+        "sewing",
+        "smoking",
+        "sports gear",
+        "storage",
+        "taxis",
+        "television",
+        "theatre",
+        "therapy",
+        "tools",
+        "toys",
+        "warehouse club",
+        "watching sport",
+        "water",
+        "work expenses",
+        "concerts",
+        "nightlife"
+       ]
+      },
+      "urgency": {
+       "type": "number",
+       "description": "How urgent it was",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "met": {
+       "type": "boolean",
+       "description": "Whether they have it"
+      }
+     },
+     "required": [
+      "need",
+      "urgency",
+      "met"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "lastMet": {
+    "type": "array",
+    "description": "When each need was last met. Also for needs that are off the list now. A need that is not in it = never met, or more than 12 months ago. The whole cell is missing = not known, as in all rows made before it existed",
+    "items": {
+     "type": "object",
+     "description": "One need that was met before",
+     "properties": {
+      "need": {
+       "type": "string",
+       "description": "A need",
+       "enum": [
+        "accountant",
+        "alcohol",
+        "banking",
+        "bedding",
+        "car rental",
+        "charity",
+        "child support",
+        "childcare",
+        "children's clothes",
+        "church",
+        "cinema",
+        "cleaner",
+        "clothes",
+        "clothing repairs",
+        "college",
+        "computer",
+        "curtains",
+        "days out",
+        "decoration",
+        "dental insurance",
+        "dentist",
+        "doctor",
+        "eating out",
+        "electricity",
+        "films",
+        "floor cleaning",
+        "flooring",
+        "furniture",
+        "garden tools",
+        "gardener",
+        "gifts",
+        "groceries",
+        "gym",
+        "haircuts",
+        "health insurance",
+        "heater or fan",
+        "heating fuel",
+        "holidays",
+        "home",
+        "home insurance",
+        "home phone",
+        "home security",
+        "hospital",
+        "internet",
+        "kitchen things",
+        "laundry",
+        "lessons",
+        "life insurance",
+        "lottery",
+        "medical equipment",
+        "medical tests",
+        "medicine",
+        "mobile phone",
+        "moving help",
+        "music",
+        "musical instruments",
+        "other insurance",
+        "photography",
+        "plants",
+        "playing sport",
+        "politics",
+        "public transport",
+        "radio",
+        "reading",
+        "rubbish collection",
+        "school supplies",
+        "sewing",
+        "smoking",
+        "sports gear",
+        "storage",
+        "taxis",
+        "television",
+        "theatre",
+        "therapy",
+        "tools",
+        "toys",
+        "warehouse club",
+        "watching sport",
+        "water",
+        "work expenses",
+        "concerts",
+        "nightlife"
+       ]
+      },
+      "monthsAgo": {
+       "type": "integer",
+       "description": "How many months ago it was last met. 1 = last month, so it is in latestNeeds with met: true",
+       "minimum": 1,
+       "maximum": 12
+      }
+     },
+     "required": [
+      "need",
+      "monthsAgo"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "labels": {
+    "type": "array",
+    "description": "ANSWER. The needs of the home. A need that is not in the list = the home does not need it",
+    "items": {
+     "type": "object",
+     "description": "One need",
+     "properties": {
+      "need": {
+       "type": "string",
+       "description": "A need",
+       "enum": [
+        "accountant",
+        "alcohol",
+        "banking",
+        "bedding",
+        "car rental",
+        "charity",
+        "child support",
+        "childcare",
+        "children's clothes",
+        "church",
+        "cinema",
+        "cleaner",
+        "clothes",
+        "clothing repairs",
+        "college",
+        "computer",
+        "curtains",
+        "days out",
+        "decoration",
+        "dental insurance",
+        "dentist",
+        "doctor",
+        "eating out",
+        "electricity",
+        "films",
+        "floor cleaning",
+        "flooring",
+        "furniture",
+        "garden tools",
+        "gardener",
+        "gifts",
+        "groceries",
+        "gym",
+        "haircuts",
+        "health insurance",
+        "heater or fan",
+        "heating fuel",
+        "holidays",
+        "home",
+        "home insurance",
+        "home phone",
+        "home security",
+        "hospital",
+        "internet",
+        "kitchen things",
+        "laundry",
+        "lessons",
+        "life insurance",
+        "lottery",
+        "medical equipment",
+        "medical tests",
+        "medicine",
+        "mobile phone",
+        "moving help",
+        "music",
+        "musical instruments",
+        "other insurance",
+        "photography",
+        "plants",
+        "playing sport",
+        "politics",
+        "public transport",
+        "radio",
+        "reading",
+        "rubbish collection",
+        "school supplies",
+        "sewing",
+        "smoking",
+        "sports gear",
+        "storage",
+        "taxis",
+        "television",
+        "theatre",
+        "therapy",
+        "tools",
+        "toys",
+        "warehouse club",
+        "watching sport",
+        "water",
+        "work expenses",
+        "concerts",
+        "nightlife"
+       ]
+      },
+      "urgency": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "How urgent it is. null = not filled in yet",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "amount": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "How much of it in a month. Dollars at the usual price. null = not filled in yet",
+       "minimum": 0
+      },
+      "confidence": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "How sure the answer is. null = not filled in yet",
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     "required": [
+      "need",
+      "urgency",
+      "amount",
+      "confidence"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "kind": {
+    "type": "string",
+    "description": "What kind of home. The model does not read it"
+   },
+   "source": {
+    "type": "object",
+    "description": "Where the row comes from. The model does not read it"
+   }
+  },
+  "required": [
+   "home",
+   "hasHome",
+   "people",
+   "latestNeeds",
+   "labels"
+  ],
+  "additionalProperties": false
+ }
+}

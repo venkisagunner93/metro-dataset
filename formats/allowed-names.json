@@ -1,0 +1,1096 @@
+{
+ "needs": [
+  "accountant",
+  "alcohol",
+  "banking",
+  "bedding",
+  "car rental",
+  "charity",
+  "child support",
+  "childcare",
+  "children's clothes",
+  "church",
+  "cinema",
+  "cleaner",
+  "clothes",
+  "clothing repairs",
+  "college",
+  "computer",
+  "curtains",
+  "days out",
+  "decoration",
+  "dental insurance",
+  "dentist",
+  "doctor",
+  "eating out",
+  "electricity",
+  "films",
+  "floor cleaning",
+  "flooring",
+  "furniture",
+  "garden tools",
+  "gardener",
+  "gifts",
+  "groceries",
+  "gym",
+  "haircuts",
+  "health insurance",
+  "heater or fan",
+  "heating fuel",
+  "holidays",
+  "home",
+  "home insurance",
+  "home phone",
+  "home security",
+  "hospital",
+  "internet",
+  "kitchen things",
+  "laundry",
+  "lessons",
+  "life insurance",
+  "lottery",
+  "medical equipment",
+  "medical tests",
+  "medicine",
+  "mobile phone",
+  "moving help",
+  "music",
+  "musical instruments",
+  "other insurance",
+  "photography",
+  "plants",
+  "playing sport",
+  "politics",
+  "public transport",
+  "radio",
+  "reading",
+  "rubbish collection",
+  "school supplies",
+  "sewing",
+  "smoking",
+  "sports gear",
+  "storage",
+  "taxis",
+  "television",
+  "theatre",
+  "therapy",
+  "tools",
+  "toys",
+  "warehouse club",
+  "watching sport",
+  "water",
+  "work expenses",
+  "concerts",
+  "nightlife"
+ ],
+ "skills": [
+  "basic work",
+  "acting",
+  "building",
+  "care",
+  "chemistry",
+  "coaching",
+  "computing",
+  "cooking",
+  "design",
+  "driving",
+  "engineering",
+  "finance",
+  "gardening",
+  "hairdressing",
+  "health",
+  "music making",
+  "teaching",
+  "textiles"
+ ],
+ "products": [
+  "food",
+  "alcohol",
+  "cigarettes",
+  "cloth",
+  "clothes",
+  "furniture",
+  "paper goods",
+  "toys",
+  "sports gear",
+  "musical instruments",
+  "building materials",
+  "tools",
+  "appliances",
+  "electronics",
+  "vehicles",
+  "medical gear",
+  "medicine",
+  "cleaning goods",
+  "chemicals",
+  "plastic",
+  "fuel",
+  "films",
+  "songs",
+  "software",
+  "farm goods",
+  "wood",
+  "metal",
+  "oil",
+  "stone",
+  "trips"
+ ],
+ "onlyFromOtherCities": [
+  "farm goods",
+  "wood",
+  "metal",
+  "oil",
+  "stone",
+  "trips"
+ ],
+ "offers": {
+  "retail": {
+   "accountant": {
+    "kind": "accountant",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "alcohol": {
+    "kind": "drinks shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "alcohol"
+    ]
+   },
+   "bedding": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "cloth"
+    ]
+   },
+   "car rental": {
+    "kind": "car rental",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "vehicles"
+    ]
+   },
+   "childcare": {
+    "kind": "nursery",
+    "skills": [
+     "care"
+    ],
+    "inputs": [
+     "toys"
+    ]
+   },
+   "children's clothes": {
+    "kind": "clothes shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "clothes"
+    ]
+   },
+   "cinema": {
+    "kind": "cinema",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "films"
+    ]
+   },
+   "cleaner": {
+    "kind": "cleaning firm",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "cleaning goods"
+    ]
+   },
+   "clothes": {
+    "kind": "clothes shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "clothes"
+    ]
+   },
+   "clothing repairs": {
+    "kind": "tailor",
+    "skills": [
+     "textiles"
+    ],
+    "inputs": [
+     "cloth"
+    ]
+   },
+   "computer": {
+    "kind": "electronics shop",
+    "skills": [
+     "computing"
+    ],
+    "inputs": [
+     "electronics",
+     "software"
+    ]
+   },
+   "curtains": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "cloth"
+    ]
+   },
+   "days out": {
+    "kind": "fun park",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": []
+   },
+   "decoration": {
+    "kind": "decorator",
+    "skills": [
+     "design"
+    ],
+    "inputs": [
+     "building materials"
+    ]
+   },
+   "dental insurance": {
+    "kind": "insurance office",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "dentist": {
+    "kind": "dentist",
+    "skills": [
+     "health"
+    ],
+    "inputs": [
+     "medical gear"
+    ]
+   },
+   "doctor": {
+    "kind": "clinic",
+    "skills": [
+     "health"
+    ],
+    "inputs": [
+     "medicine",
+     "medical gear",
+     "software"
+    ]
+   },
+   "eating out": {
+    "kind": "restaurant",
+    "skills": [
+     "cooking"
+    ],
+    "inputs": [
+     "food",
+     "alcohol"
+    ]
+   },
+   "electricity": {
+    "kind": "power company",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "fuel"
+    ]
+   },
+   "films": {
+    "kind": "media shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "films",
+     "software"
+    ]
+   },
+   "floor cleaning": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "appliances"
+    ]
+   },
+   "flooring": {
+    "kind": "decorator",
+    "skills": [
+     "building"
+    ],
+    "inputs": [
+     "building materials"
+    ]
+   },
+   "furniture": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "furniture"
+    ]
+   },
+   "garden tools": {
+    "kind": "tool shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "tools"
+    ]
+   },
+   "gardener": {
+    "kind": "garden shop",
+    "skills": [
+     "gardening"
+    ],
+    "inputs": [
+     "tools"
+    ]
+   },
+   "gifts": {
+    "kind": "gift shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "toys"
+    ]
+   },
+   "groceries": {
+    "kind": "grocery shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "food"
+    ]
+   },
+   "gym": {
+    "kind": "sports club",
+    "skills": [
+     "coaching"
+    ],
+    "inputs": [
+     "sports gear"
+    ]
+   },
+   "haircuts": {
+    "kind": "hair salon",
+    "skills": [
+     "hairdressing"
+    ],
+    "inputs": [
+     "cleaning goods"
+    ]
+   },
+   "health insurance": {
+    "kind": "insurance office",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "heater or fan": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "appliances"
+    ]
+   },
+   "heating fuel": {
+    "kind": "power company",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "fuel"
+    ]
+   },
+   "holidays": {
+    "kind": "travel agency",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "trips",
+     "software"
+    ]
+   },
+   "home": {
+    "kind": "real estate company",
+    "skills": [
+     "building"
+    ],
+    "inputs": [
+     "building materials"
+    ]
+   },
+   "home insurance": {
+    "kind": "insurance office",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "home phone": {
+    "kind": "phone company",
+    "skills": [
+     "computing"
+    ],
+    "inputs": [
+     "electronics"
+    ]
+   },
+   "home security": {
+    "kind": "electronics shop",
+    "skills": [
+     "computing"
+    ],
+    "inputs": [
+     "electronics",
+     "software"
+    ]
+   },
+   "hospital": {
+    "kind": "hospital",
+    "skills": [
+     "health",
+     "care"
+    ],
+    "inputs": [
+     "medicine",
+     "medical gear",
+     "software"
+    ]
+   },
+   "internet": {
+    "kind": "phone company",
+    "skills": [
+     "computing"
+    ],
+    "inputs": [
+     "electronics",
+     "software"
+    ]
+   },
+   "kitchen things": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "appliances"
+    ]
+   },
+   "laundry": {
+    "kind": "cleaning firm",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "cleaning goods"
+    ]
+   },
+   "lessons": {
+    "kind": "lesson studio",
+    "skills": [
+     "teaching"
+    ],
+    "inputs": [
+     "paper goods"
+    ]
+   },
+   "life insurance": {
+    "kind": "insurance office",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "lottery": {
+    "kind": "kiosk",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "paper goods"
+    ]
+   },
+   "medical equipment": {
+    "kind": "pharmacy",
+    "skills": [
+     "health"
+    ],
+    "inputs": [
+     "medical gear"
+    ]
+   },
+   "medical tests": {
+    "kind": "clinic",
+    "skills": [
+     "health"
+    ],
+    "inputs": [
+     "medical gear",
+     "software"
+    ]
+   },
+   "medicine": {
+    "kind": "pharmacy",
+    "skills": [
+     "health"
+    ],
+    "inputs": [
+     "medicine"
+    ]
+   },
+   "mobile phone": {
+    "kind": "phone company",
+    "skills": [
+     "computing"
+    ],
+    "inputs": [
+     "electronics",
+     "software"
+    ]
+   },
+   "moving help": {
+    "kind": "taxi firm",
+    "skills": [
+     "driving"
+    ],
+    "inputs": [
+     "vehicles",
+     "fuel"
+    ]
+   },
+   "music": {
+    "kind": "media shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "songs",
+     "software"
+    ]
+   },
+   "musical instruments": {
+    "kind": "music shop",
+    "skills": [
+     "music making"
+    ],
+    "inputs": [
+     "musical instruments"
+    ]
+   },
+   "other insurance": {
+    "kind": "insurance office",
+    "skills": [
+     "finance"
+    ],
+    "inputs": [
+     "software"
+    ]
+   },
+   "photography": {
+    "kind": "photo studio",
+    "skills": [
+     "design"
+    ],
+    "inputs": [
+     "electronics",
+     "software"
+    ]
+   },
+   "plants": {
+    "kind": "garden shop",
+    "skills": [
+     "gardening"
+    ],
+    "inputs": [
+     "farm goods"
+    ]
+   },
+   "playing sport": {
+    "kind": "sports club",
+    "skills": [
+     "coaching"
+    ],
+    "inputs": [
+     "sports gear"
+    ]
+   },
+   "radio": {
+    "kind": "broadcaster",
+    "skills": [
+     "music making"
+    ],
+    "inputs": [
+     "songs"
+    ]
+   },
+   "reading": {
+    "kind": "book shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "paper goods"
+    ]
+   },
+   "school supplies": {
+    "kind": "book shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "paper goods"
+    ]
+   },
+   "sewing": {
+    "kind": "tailor",
+    "skills": [
+     "textiles"
+    ],
+    "inputs": [
+     "cloth"
+    ]
+   },
+   "smoking": {
+    "kind": "kiosk",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "cigarettes"
+    ]
+   },
+   "sports gear": {
+    "kind": "sports club",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "sports gear"
+    ]
+   },
+   "storage": {
+    "kind": "home shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "furniture"
+    ]
+   },
+   "taxis": {
+    "kind": "taxi firm",
+    "skills": [
+     "driving"
+    ],
+    "inputs": [
+     "vehicles",
+     "fuel"
+    ]
+   },
+   "television": {
+    "kind": "broadcaster",
+    "skills": [
+     "acting"
+    ],
+    "inputs": [
+     "films"
+    ]
+   },
+   "theatre": {
+    "kind": "theatre",
+    "skills": [
+     "acting"
+    ],
+    "inputs": [
+     "songs"
+    ]
+   },
+   "therapy": {
+    "kind": "clinic",
+    "skills": [
+     "care"
+    ],
+    "inputs": []
+   },
+   "tools": {
+    "kind": "tool shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "tools"
+    ]
+   },
+   "toys": {
+    "kind": "gift shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "toys"
+    ]
+   },
+   "warehouse club": {
+    "kind": "warehouse club",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "food",
+     "cleaning goods"
+    ]
+   },
+   "watching sport": {
+    "kind": "sports club",
+    "skills": [
+     "coaching"
+    ],
+    "inputs": [
+     "sports gear"
+    ]
+   },
+   "work expenses": {
+    "kind": "tool shop",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "tools",
+     "clothes"
+    ]
+   },
+   "concerts": {
+    "kind": "concert hall",
+    "skills": [
+     "music making"
+    ],
+    "inputs": [
+     "musical instruments"
+    ]
+   },
+   "nightlife": {
+    "kind": "bar",
+    "skills": [
+     "basic work",
+     "music making"
+    ],
+    "inputs": [
+     "alcohol",
+     "songs"
+    ]
+   }
+  },
+  "sez": {
+   "food": {
+    "kind": "food factory",
+    "skills": [
+     "cooking"
+    ],
+    "inputs": [
+     "farm goods"
+    ]
+   },
+   "alcohol": {
+    "kind": "alcohol factory",
+    "skills": [
+     "cooking"
+    ],
+    "inputs": [
+     "farm goods"
+    ]
+   },
+   "cigarettes": {
+    "kind": "cigarettes factory",
+    "skills": [
+     "basic work"
+    ],
+    "inputs": [
+     "farm goods"
+    ]
+   },
+   "cloth": {
+    "kind": "cloth factory",
+    "skills": [
+     "textiles"
+    ],
+    "inputs": [
+     "farm goods"
+    ]
+   },
+   "clothes": {
+    "kind": "clothes factory",
+    "skills": [
+     "textiles"
+    ],
+    "inputs": [
+     "cloth"
+    ]
+   },
+   "furniture": {
+    "kind": "furniture factory",
+    "skills": [
+     "design"
+    ],
+    "inputs": [
+     "wood",
+     "cloth"
+    ]
+   },
+   "paper goods": {
+    "kind": "paper goods factory",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "wood"
+    ]
+   },
+   "toys": {
+    "kind": "toys factory",
+    "skills": [
+     "design"
+    ],
+    "inputs": [
+     "wood",
+     "plastic"
+    ]
+   },
+   "sports gear": {
+    "kind": "sports gear factory",
+    "skills": [
+     "textiles"
+    ],
+    "inputs": [
+     "cloth",
+     "plastic"
+    ]
+   },
+   "musical instruments": {
+    "kind": "musical instruments factory",
+    "skills": [
+     "design"
+    ],
+    "inputs": [
+     "wood",
+     "metal"
+    ]
+   },
+   "building materials": {
+    "kind": "building materials factory",
+    "skills": [
+     "building"
+    ],
+    "inputs": [
+     "wood",
+     "stone"
+    ]
+   },
+   "tools": {
+    "kind": "tools factory",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "wood",
+     "metal"
+    ]
+   },
+   "appliances": {
+    "kind": "appliances factory",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "metal",
+     "electronics"
+    ]
+   },
+   "electronics": {
+    "kind": "electronics factory",
+    "skills": [
+     "engineering",
+     "computing"
+    ],
+    "inputs": [
+     "metal",
+     "plastic"
+    ]
+   },
+   "vehicles": {
+    "kind": "vehicles factory",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "metal",
+     "electronics"
+    ]
+   },
+   "medical gear": {
+    "kind": "medical gear factory",
+    "skills": [
+     "engineering"
+    ],
+    "inputs": [
+     "metal",
+     "plastic"
+    ]
+   },
+   "medicine": {
+    "kind": "medicine factory",
+    "skills": [
+     "chemistry"
+    ],
+    "inputs": [
+     "chemicals"
+    ]
+   },
+   "cleaning goods": {
+    "kind": "cleaning goods factory",
+    "skills": [
+     "chemistry"
+    ],
+    "inputs": [
+     "chemicals"
+    ]
+   },
+   "chemicals": {
+    "kind": "chemicals factory",
+    "skills": [
+     "chemistry"
+    ],
+    "inputs": [
+     "oil"
+    ]
+   },
+   "plastic": {
+    "kind": "plastic factory",
+    "skills": [
+     "chemistry"
+    ],
+    "inputs": [
+     "oil"
+    ]
+   },
+   "fuel": {
+    "kind": "fuel factory",
+    "skills": [
+     "chemistry"
+    ],
+    "inputs": [
+     "oil"
+    ]
+   },
+   "films": {
+    "kind": "film studio",
+    "skills": [
+     "acting",
+     "design"
+    ],
+    "inputs": [
+     "electronics",
+     "songs"
+    ]
+   },
+   "songs": {
+    "kind": "music studio",
+    "skills": [
+     "music making"
+    ],
+    "inputs": [
+     "electronics",
+     "musical instruments"
+    ]
+   },
+   "software": {
+    "kind": "software company",
+    "skills": [
+     "computing"
+    ],
+    "inputs": []
+   }
+  }
+ },
+ "cannotBeKept": [
+  "accountant",
+  "car rental",
+  "childcare",
+  "cinema",
+  "cleaner",
+  "clothing repairs",
+  "concerts",
+  "days out",
+  "decoration",
+  "dental insurance",
+  "dentist",
+  "doctor",
+  "eating out",
+  "electricity",
+  "gardener",
+  "gym",
+  "haircuts",
+  "health insurance",
+  "holidays",
+  "home insurance",
+  "home phone",
+  "hospital",
+  "internet",
+  "laundry",
+  "lessons",
+  "life insurance",
+  "lottery",
+  "medical tests",
+  "mobile phone",
+  "moving help",
+  "nightlife",
+  "other insurance",
+  "photography",
+  "playing sport",
+  "radio",
+  "taxis",
+  "television",
+  "theatre",
+  "therapy",
+  "watching sport"
+ ]
+}

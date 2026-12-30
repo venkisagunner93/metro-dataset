@@ -1,0 +1,144 @@
+[
+ {
+  "home": null,
+  "hasHome": null,
+  "people": [
+   {
+    "name": null,
+    "person": null,
+    "partner": null,
+    "parentsInHome": [
+     null
+    ],
+    "childrenInHome": [
+     null
+    ],
+    "ageMonths": null,
+    "sex": null,
+    "monthsSinceMovingHere": null,
+    "education": null,
+    "status": null,
+    "job": null,
+    "monthsWorked": null,
+    "savings": null,
+    "retirementFund": null,
+    "health": null,
+    "lastMonth": {
+     "income": null,
+     "tax": null,
+     "food": null,
+     "rent": null,
+     "childCosts": null,
+     "extras": null,
+     "toParents": null,
+     "fromChildren": null,
+     "intoRetirement": null,
+     "fromRetirement": null,
+     "retirementGrowth": null,
+     "fromPartner": null,
+     "inherited": null,
+     "unpaid": null,
+     "wealthChange": null
+    },
+    "traits": {
+     "drive": {
+      "content": null,
+      "measured": null,
+      "riskTaker": null
+     },
+     "moneyHabit": {
+      "stingy": null,
+      "balanced": null,
+      "lavish": null
+     },
+     "lifestyle": {
+      "lazy": null,
+      "social": null,
+      "partyAnimal": null
+     },
+     "politics": {
+      "left": null,
+      "center": null,
+      "right": null
+     },
+     "temperament": {
+      "calm": null,
+      "anxious": null,
+      "hotHeaded": null
+     }
+    },
+    "birthTraits": {
+     "drive": {
+      "content": null,
+      "measured": null,
+      "riskTaker": null
+     },
+     "moneyHabit": {
+      "stingy": null,
+      "balanced": null,
+      "lavish": null
+     },
+     "lifestyle": {
+      "lazy": null,
+      "social": null,
+      "partyAnimal": null
+     },
+     "politics": {
+      "left": null,
+      "center": null,
+      "right": null
+     },
+     "temperament": {
+      "calm": null,
+      "anxious": null,
+      "hotHeaded": null
+     }
+    },
+    "desires": {
+     "study": null,
+     "work": null
+    },
+    "listening": {
+     "partner": null,
+     "family": null,
+     "friends": null,
+     "city": null
+    },
+    "people": {
+     "friends": null,
+     "siblings": null,
+     "livingParents": null,
+     "childrenElsewhere": null,
+     "otherFamily": null
+    },
+    "timeTogether": {
+     "friends": null,
+     "familyElsewhere": null
+    }
+   }
+  ],
+  "latestNeeds": [
+   {
+    "need": null,
+    "urgency": null,
+    "met": null
+   }
+  ],
+  "lastMet": [
+   {
+    "need": null,
+    "monthsAgo": null
+   }
+  ],
+  "labels": [
+   {
+    "need": null,
+    "urgency": null,
+    "amount": null,
+    "confidence": null
+   }
+  ],
+  "kind": null,
+  "source": {}
+ }
+]

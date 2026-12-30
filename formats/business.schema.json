@@ -1,0 +1,558 @@
+{
+ "title": "Stores and factories",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "description": "One store or factory in one month",
+  "properties": {
+   "id": {
+    "type": "string",
+    "description": "An id for the row, used once"
+   },
+   "engine": {
+    "type": "string",
+    "description": "Whose row it is",
+    "enum": [
+     "retail",
+     "sez"
+    ]
+   },
+   "money": {
+    "type": "number",
+    "description": "Money it has. Dollars"
+   },
+   "materialsAllow": {
+    "type": [
+     "number",
+     "null"
+    ],
+    "description": "The most it could make this month with the materials in stock at the start of the month. What it buys this month is used next month. Dollars at the usual price. null = it needs no materials",
+    "minimum": 0
+   },
+   "owner": {
+    "type": [
+     "object",
+     "null"
+    ],
+    "description": "The traits of whoever owns it, now. null = nobody owns it, as when the city runs it. The whole cell is missing = not known, as in all rows made before it existed",
+    "properties": {
+     "drive": {
+      "type": "object",
+      "description": "Adds up to 100",
+      "properties": {
+       "content": {
+        "type": "number",
+        "description": "content. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "measured": {
+        "type": "number",
+        "description": "measured. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "riskTaker": {
+        "type": "number",
+        "description": "riskTaker. Percent",
+        "minimum": 0,
+        "maximum": 100
+       }
+      },
+      "required": [
+       "content",
+       "measured",
+       "riskTaker"
+      ],
+      "additionalProperties": false
+     },
+     "moneyHabit": {
+      "type": "object",
+      "description": "Adds up to 100",
+      "properties": {
+       "stingy": {
+        "type": "number",
+        "description": "stingy. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "balanced": {
+        "type": "number",
+        "description": "balanced. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "lavish": {
+        "type": "number",
+        "description": "lavish. Percent",
+        "minimum": 0,
+        "maximum": 100
+       }
+      },
+      "required": [
+       "stingy",
+       "balanced",
+       "lavish"
+      ],
+      "additionalProperties": false
+     },
+     "lifestyle": {
+      "type": "object",
+      "description": "Adds up to 100",
+      "properties": {
+       "lazy": {
+        "type": "number",
+        "description": "lazy. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "social": {
+        "type": "number",
+        "description": "social. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "partyAnimal": {
+        "type": "number",
+        "description": "partyAnimal. Percent",
+        "minimum": 0,
+        "maximum": 100
+       }
+      },
+      "required": [
+       "lazy",
+       "social",
+       "partyAnimal"
+      ],
+      "additionalProperties": false
+     },
+     "politics": {
+      "type": "object",
+      "description": "Adds up to 100",
+      "properties": {
+       "left": {
+        "type": "number",
+        "description": "left. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "center": {
+        "type": "number",
+        "description": "center. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "right": {
+        "type": "number",
+        "description": "right. Percent",
+        "minimum": 0,
+        "maximum": 100
+       }
+      },
+      "required": [
+       "left",
+       "center",
+       "right"
+      ],
+      "additionalProperties": false
+     },
+     "temperament": {
+      "type": "object",
+      "description": "Adds up to 100",
+      "properties": {
+       "calm": {
+        "type": "number",
+        "description": "calm. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "anxious": {
+        "type": "number",
+        "description": "anxious. Percent",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "hotHeaded": {
+        "type": "number",
+        "description": "hotHeaded. Percent",
+        "minimum": 0,
+        "maximum": 100
+       }
+      },
+      "required": [
+       "calm",
+       "anxious",
+       "hotHeaded"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "required": [
+     "drive",
+     "moneyHabit",
+     "lifestyle",
+     "politics",
+     "temperament"
+    ],
+    "additionalProperties": false
+   },
+   "sells": {
+    "type": "object",
+    "description": "The one thing it sells",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "A need (store) or a product (factory)"
+     },
+     "amount": {
+      "type": "number",
+      "description": "Last month. Dollars a month at the usual price",
+      "minimum": 0
+     },
+     "missed": {
+      "type": "number",
+      "description": "Wanted last month but not sold or not found. Dollars",
+      "minimum": 0
+     },
+     "inStock": {
+      "type": [
+       "number",
+       "null"
+      ],
+      "description": "Left over. Dollars. null = cannot be kept",
+      "minimum": 0
+     },
+     "price": {
+      "type": "number",
+      "description": "Percent of the usual price",
+      "minimum": 0
+     },
+     "othersOffering": {
+      "type": "integer",
+      "description": "How many others offer it",
+      "minimum": 0
+     }
+    },
+    "required": [
+     "name",
+     "amount",
+     "missed",
+     "inStock",
+     "price",
+     "othersOffering"
+    ]
+   },
+   "buys": {
+    "type": "array",
+    "description": "One for each material",
+    "items": {
+     "type": "object",
+     "description": "One material",
+     "properties": {
+      "name": {
+       "type": "string",
+       "enum": [
+        "food",
+        "alcohol",
+        "cigarettes",
+        "cloth",
+        "clothes",
+        "furniture",
+        "paper goods",
+        "toys",
+        "sports gear",
+        "musical instruments",
+        "building materials",
+        "tools",
+        "appliances",
+        "electronics",
+        "vehicles",
+        "medical gear",
+        "medicine",
+        "cleaning goods",
+        "chemicals",
+        "plastic",
+        "fuel",
+        "films",
+        "songs",
+        "software",
+        "farm goods",
+        "wood",
+        "metal",
+        "oil",
+        "stone",
+        "trips"
+       ],
+       "description": "A product or raw material"
+      },
+      "amount": {
+       "type": "number",
+       "description": "Last month. Dollars a month at the usual price",
+       "minimum": 0
+      },
+      "missed": {
+       "type": "number",
+       "description": "Wanted last month but not sold or not found. Dollars",
+       "minimum": 0
+      },
+      "inStock": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Left over. Dollars. null = cannot be kept",
+       "minimum": 0
+      },
+      "price": {
+       "type": "number",
+       "description": "Percent of the usual price",
+       "minimum": 0
+      },
+      "othersOffering": {
+       "type": "integer",
+       "description": "How many others offer it",
+       "minimum": 0
+      }
+     },
+     "required": [
+      "name",
+      "amount",
+      "missed",
+      "inStock",
+      "price",
+      "othersOffering"
+     ]
+    }
+   },
+   "hires": {
+    "type": "array",
+    "description": "One for each discipline",
+    "items": {
+     "type": "object",
+     "description": "One discipline",
+     "properties": {
+      "discipline": {
+       "type": "string",
+       "enum": [
+        "basic work",
+        "acting",
+        "building",
+        "care",
+        "chemistry",
+        "coaching",
+        "computing",
+        "cooking",
+        "design",
+        "driving",
+        "engineering",
+        "finance",
+        "gardening",
+        "hairdressing",
+        "health",
+        "music making",
+        "teaching",
+        "textiles"
+       ],
+       "description": "What they studied, or basic work"
+      },
+      "workers": {
+       "type": "integer",
+       "description": "How many work there now",
+       "minimum": 0
+      },
+      "missed": {
+       "type": "integer",
+       "description": "How many more it wanted last month but could not hire",
+       "minimum": 0
+      },
+      "pay": {
+       "type": "number",
+       "description": "Percent of the usual pay",
+       "minimum": 0
+      },
+      "looking": {
+       "type": "integer",
+       "description": "How many people of this discipline look for a job",
+       "minimum": 0
+      },
+      "bestSkill": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Skill of the best one. null = nobody works there",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "averageSkill": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Their average skill. null = nobody works there",
+       "minimum": 0,
+       "maximum": 100
+      }
+     },
+     "required": [
+      "discipline",
+      "workers",
+      "missed",
+      "pay",
+      "looking",
+      "bestSkill",
+      "averageSkill"
+     ]
+    }
+   },
+   "labels": {
+    "type": "object",
+    "description": "ANSWER",
+    "properties": {
+     "sells": {
+      "type": "object",
+      "description": "For the thing it sells",
+      "properties": {
+       "amount": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "description": "How much it wants to sell next month. Dollars a month at the usual price. null = not filled in yet",
+        "minimum": 0
+       },
+       "price": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "description": "Percent of the usual price. null = not filled in yet",
+        "minimum": 0
+       },
+       "confidence": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "description": "How sure the answer is. null = not filled in yet",
+        "minimum": 0,
+        "maximum": 1
+       }
+      },
+      "required": [
+       "amount",
+       "price",
+       "confidence"
+      ]
+     },
+     "buys": {
+      "type": "array",
+      "description": "One for each material, same order as in buys",
+      "items": {
+       "type": "object",
+       "description": "One material",
+       "properties": {
+        "name": {
+         "type": "string",
+         "description": "The same name as in buys"
+        },
+        "amount": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "How much it wants to buy next month. Dollars a month at the usual price. null = not filled in yet",
+         "minimum": 0
+        },
+        "price": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "Percent of the usual price. null = not filled in yet",
+         "minimum": 0
+        },
+        "confidence": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "How sure the answer is. null = not filled in yet",
+         "minimum": 0,
+         "maximum": 1
+        }
+       },
+       "required": [
+        "name",
+        "amount",
+        "price",
+        "confidence"
+       ]
+      }
+     },
+     "hires": {
+      "type": "array",
+      "description": "One for each discipline, same order as in hires",
+      "items": {
+       "type": "object",
+       "description": "One discipline",
+       "properties": {
+        "discipline": {
+         "type": "string",
+         "description": "The same as in hires"
+        },
+        "workers": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "How many it wants next month in all, not how many more. null = not filled in yet",
+         "minimum": 0
+        },
+        "pay": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "Percent of the usual pay. null = not filled in yet",
+         "minimum": 0
+        },
+        "confidence": {
+         "type": [
+          "number",
+          "null"
+         ],
+         "description": "How sure the answer is. null = not filled in yet",
+         "minimum": 0,
+         "maximum": 1
+        }
+       },
+       "required": [
+        "discipline",
+        "workers",
+        "pay",
+        "confidence"
+       ]
+      }
+     }
+    },
+    "required": [
+     "sells",
+     "buys",
+     "hires"
+    ]
+   }
+  },
+  "required": [
+   "id",
+   "engine",
+   "money",
+   "materialsAllow",
+   "owner",
+   "sells",
+   "buys",
+   "hires",
+   "labels"
+  ]
+ }
+}
